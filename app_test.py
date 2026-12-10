@@ -57,5 +57,5 @@ def test_horizontal_win_across_board(empty_board, start_col):
 
 
 def test_is_invalid_location(empty_board):
-    col = 17
+    col = 16
     assert is_valid_location(empty_board, col) is False
